@@ -1,0 +1,2 @@
+Git Graph demo history
+Line from main branch
